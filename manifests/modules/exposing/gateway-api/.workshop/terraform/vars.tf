@@ -50,5 +50,5 @@ variable "inbound_cidrs" {
 variable "gateway_api_version" {
   description = "The version of gateway-api CRDs to install"
   type        = string
-  default     = "v1.2.0"
+  default     = "v1.6.1"
 }
